@@ -2,4 +2,4 @@
 * Ideas
   * [[MongoDB Implementation]]
   * [[Versioning in Jackalope MongoDB]]
-  * [[Versioning in Jackalope Doctrine DBAL]]
+  * **[[Versioning in Jackalope Doctrine DBAL]]**
