@@ -1,0 +1,1 @@
+Basically the same as [[Versioning in Jackalope MongoDB]], but implemented in the Doctrine DBAL implementation.
