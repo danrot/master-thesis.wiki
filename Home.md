@@ -5,6 +5,7 @@
   * **[[Versioning in Jackalope Doctrine DBAL]]**
 * [[Use cases]]
 * [[Challenges]]
+* [[Applications using PHPCR]]
 * [[References]]
 * Meeting
   * [[1st Meeting on the 10th September 2014]]
