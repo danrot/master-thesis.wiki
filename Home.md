@@ -4,6 +4,7 @@
   * [[Versioning in Jackalope MongoDB]]
   * **[[Versioning in Jackalope Doctrine DBAL]]**
 * [[Use cases]]
+* [[Challenges]]
 * [[References]]
 * Meeting
   * [[1st Meeting on the 10th September 2014]]
