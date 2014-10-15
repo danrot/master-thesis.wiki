@@ -4,6 +4,7 @@
   * [[Versioning in Jackalope MongoDB]]
   * **[[Versioning in Jackalope Doctrine DBAL]]**
 * [[Use cases]]
+* [[Usage]]
 * [[Challenges]]
 * [[Applications using PHPCR]]
 * [[References]]
