@@ -12,3 +12,4 @@
   * [[1st Meeting on the 10th September 2014]]
   * [[2nd Meeting on the 7th October 2014]]
   * [[3rd Meeting on the 26th of January 2015]]
+  * [[4th Meeting on the 11th February 2015]]
