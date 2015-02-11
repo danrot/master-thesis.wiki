@@ -7,3 +7,4 @@
 * PLM Versioning
 * Git and VCS Analogy
   * Perfomance vs Memory
+  * Find literature about Git and VCS in general
