@@ -14,3 +14,4 @@
   * [[3rd Meeting on the 26th of January 2015]]
   * [[4th Meeting on the 11th February 2015]]
   * [[5th Meeting on the 3rd March 2015]]
+  * [[6th Meeting on the 17th March 2015]]
