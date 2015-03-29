@@ -15,3 +15,5 @@
   * [[4th Meeting on the 11th February 2015]]
   * [[5th Meeting on the 3rd March 2015]]
   * [[6th Meeting on the 17th March 2015]]
+* IRC
+  * [[IRC: Auto creating properties for mix:versionable]]
