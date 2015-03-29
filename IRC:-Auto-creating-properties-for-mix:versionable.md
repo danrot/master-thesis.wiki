@@ -1,3 +1,4 @@
+```
 [21:26:04]  <danrot>	I am currently working on the versioning implementation of jackalope-doctrine-dbal, and asking myself where the best place would be to add the required properties for the mix:versionable mixin
 [21:26:15]  <danrot>	Any ideas? /cc dantleech lsmith
 [21:30:57]  <@lsmith>	i think to answer that you need to explain a bit more about your general storage concept for versioning
@@ -51,3 +52,4 @@
 [21:45:39]  <@dbu>	jackalope-doctrine-dbal is not yet using it though, that is the pull request i linked
 [21:51:13]  <danrot>	The question to me is where the version manager can hook in
 [21:51:28]  <danrot>	How is that handled in jackrabbit? I guess jackrabbit is doing all of this work, right?
+```
